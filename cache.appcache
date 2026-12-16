@@ -1,6 +1,7 @@
 CACHE MANIFEST
-# 14.02 + 14.04 + OMAR KOXE VVIP GOLD (rev 5)
+# OMAR KOXE VVIP GOLD - offline cache revision 6
 
+CACHE:
 ./
 index.html
 load.html
@@ -8,7 +9,11 @@ load.html?payload=hen
 load.html?payload=hen&log=1
 load.html?payload=goldhen
 load.html?payload=goldhen&log=1
+cache.appcache
 rpc_worker.js
+index.html
+assets/omar-koxe-background.jpg
+assets/kurdistan-gold-medallion.png
 js/jb.js
 js/afterglow.js
 js/chain_afunix.js
