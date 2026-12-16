@@ -99,8 +99,8 @@
       .warn { color: #fc0; }
       code  { color: #fff; background: #222; padding: 2px 4px; }
     
-      html,body{min-height:100%;background:#080604;color:#fff;font-family:Georgia,serif;overflow:hidden}
-      body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(4,7,13,.42),rgba(3,3,2,.88)),url("assets/omar-koxe-background.jpg") center/cover no-repeat}
+      html{min-height:100%;background:#080604}body{min-height:100%;background:transparent;color:#fff;font-family:Georgia,serif;overflow:hidden;position:relative;isolation:isolate}
+      body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,7,13,.42),rgba(3,3,2,.88)),url("assets/omar-koxe-background.jpg") center/cover no-repeat}
       body:after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 50% 48%,rgba(255,190,55,.18),transparent 38%)}
       #brand{position:fixed;top:0;left:0;right:0;border:0;background:linear-gradient(180deg,rgba(5,4,3,.72),transparent);justify-content:center;color:#f3d38a;font:900 19px Georgia,serif;letter-spacing:.25em;text-shadow:0 0 18px #d99d2c}
       #brand img{display:none}

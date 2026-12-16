@@ -1,36 +1,15 @@
 CACHE MANIFEST
-# OMAR KOXE VVIP GOLD - offline cache revision 6
+# OMAR KOXE VVIP GOLD - offline cache revision 7
 
 CACHE:
 ./
-index.html
-load.html
-load.html?payload=hen
-load.html?payload=hen&log=1
-load.html?payload=goldhen
-load.html?payload=goldhen&log=1
-cache.appcache
-rpc_worker.js
-index.html
-assets/omar-koxe-background.jpg
 assets/kurdistan-gold-medallion.png
-js/jb.js
-js/afterglow.js
-js/chain_afunix.js
-js/chain_lapse.js
-js/chain_poops.js
-js/stages/01_fire_bh.js
-js/stages/02_hen_def.js
-js/core.js
-js/mem.js
-js/int64.js
-js/ps4_offsets.js
-js/rpc_worker.js
-bin/hen.bin
-bin/hen_1404.bin
+assets/omar-koxe-background.jpg
 bin/goldhen.bin
 bin/goldhen_1402.bin
 bin/goldhen_1404.bin
+bin/hen.bin
+bin/hen_1404.bin
 bin/patches/1001.bin
 bin/patches/1100.bin
 bin/patches/1150.bin
@@ -42,6 +21,21 @@ bin/patches/1350.bin
 bin/patches/1352.bin
 bin/patches/1400.bin
 bin/patches/1402.bin
+index.html
+js/afterglow.js
+js/chain_afunix.js
+js/chain_lapse.js
+js/chain_poops.js
+js/core.js
+js/int64.js
+js/jb.js
+js/mem.js
+js/ps4_offsets.js
+js/rpc_worker.js
+js/stages/01_fire_bh.js
+js/stages/02_hen_def.js
+load.html
+rpc_worker.js
 
 NETWORK:
 *
